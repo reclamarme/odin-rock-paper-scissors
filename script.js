@@ -45,3 +45,5 @@ let getHumanChoice = () => {
             break;
     }
 };
+
+console.log(getHumanChoice());
