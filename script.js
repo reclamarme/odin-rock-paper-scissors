@@ -1,3 +1,7 @@
+// initialize variables in the global scope to track the players score
+let humanScore = 0;
+let computerScore = 0;
+
 // get computer choice
 let getComputerChoice = () => {
     let choice = Math.floor((Math.random() * 3) + 1);
@@ -47,3 +51,4 @@ let getHumanChoice = () => {
 };
 
 console.log(getHumanChoice());
+
