@@ -19,3 +19,5 @@ let getComputerChoice = () => {
             break;
     }
 };
+
+console.log(getComputerChoice());
