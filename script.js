@@ -1,1 +1,3 @@
-console.log("Hello World");
+let getComputerChoice = () => {
+    let choice = Math.floor((Math.random() * 3) + 1);
+};
